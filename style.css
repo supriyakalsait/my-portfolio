@@ -1,0 +1,155 @@
+
+/* CSS Variables */
+:root {
+    --primary-color: #263849;
+    --secondary-color: #D8A47F;
+    --background-color: #F8F6F2;
+    --text-color: #333333;
+    --font-family: Arial, sans-serif;
+}
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 20px auto;
+}
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--primary-color);
+    padding: 20px 8%;
+}
+
+section {
+    padding: 60px 8%;
+}
+
+#home {
+    text-align: center;
+    padding: 100px 8%;
+    background-color: #EDE7DF;
+}
+
+#about img {
+    border-radius: 50%;
+    margin: 20px 0;
+    object-fit: cover;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: var(--secondary-color);
+}
+
+/* Sections */
+section {
+    padding: 60px 8%;
+}
+
+section h2 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+#home {
+    text-align: center;
+    padding: 100px 8%;
+    background-color: #EDE7DF;
+}
+
+#home h1 {
+    font-size: 40px;
+    color: var(--primary-color);
+}
+
+/* About */
+#about img {
+    border-radius: 50%;
+    margin: 20px 0;
+    object-fit: cover;
+}
+
+/* Projects */
+.project-container {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    flex: 1;
+    min-width: 220px;
+    padding: 25px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+}
+
+.project-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 12px;
+}
+
+.project-card a {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--primary-color);
+}
+
+/* Contact */
+#contact {
+    background-color: #EDE7DF;
+}
+
+/* Footer */
+footer {
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
