@@ -88,7 +88,7 @@ section {
 
 section h2 {
     color: var(--primary-color);
-    margin-bottom: 20x;
+  margin-bottom: 20px;
 }
 
 #home {
@@ -152,4 +152,65 @@ footer {
     color: white;
     text-align: center;
     padding: 20px;
+}
+/* Responsive Design */
+
+#menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* Tablet and Mobile */
+@media screen and (max-width: 768px) {
+
+    header {
+        padding: 15px 5%;
+    }
+
+    nav {
+        flex-wrap: wrap;
+    }
+
+    #menu-btn {
+        display: block;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 15px;
+        padding-top: 20px;
+    }
+
+    nav ul.open {
+        display: flex;
+    }
+
+    section {
+        padding: 40px 5%;
+    }
+
+    #home {
+        padding: 70px 5%;
+    }
+
+    #home h1 {
+        font-size: 30px;
+    }
+
+    .project-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .project-card {
+        width: 100%;
+        min-width: 0;
+    }
+
 }
